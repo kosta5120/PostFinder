@@ -1,0 +1,1273 @@
+{
+  "hit_rate": 0.16071428571428573,
+  "avg_precision": 0.16071428571428573,
+  "n": 56,
+  "results": [
+    {
+      "question": "Who posted about Sergio Hudson fittings at NYFW on Facebook?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61450_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_6283_chunk_0",
+        "ig_6045_chunk_0",
+        "ig_5615_chunk_0",
+        "ig_5830_chunk_0",
+        "ig_5399_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Yulia Saparniiazova posted about Sergio Hudson fittings at NYFW.\n\nSources used:\n- ig_6283_chunk_0\n- ig_6045_chunk_0\n- ig_5615_chunk_0\n- ig_5830_chunk_0\n- ig_5399_chunk_0",
+      "sources_cited": [
+        "ig_6283_chunk_0",
+        "ig_6045_chunk_0",
+        "ig_5615_chunk_0",
+        "ig_5830_chunk_0",
+        "ig_5399_chunk_0"
+      ]
+    },
+    {
+      "question": "Which designer's f/w 2026 show did Yulia Saparniiazova cover at NYFW?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61451_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61484_chunk_0",
+        "fb_61469_chunk_0",
+        "fb_63849_chunk_0",
+        "fb_63874_chunk_0",
+        "fb_63824_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Nardo’s did a s/s 2026 show at NYFW.\n\nSources used:\n- fb_61469_chunk_0\n- fb_63849_chunk_0\n- fb_63874_chunk_0\n- fb_63824_chunk_0",
+      "sources_cited": [
+        "fb_61469_chunk_0",
+        "fb_63849_chunk_0",
+        "fb_63874_chunk_0",
+        "fb_63824_chunk_0"
+      ]
+    },
+    {
+      "question": "Who is the videographer credited in Yulia Saparniiazova's NYFW Facebook posts?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61450_chunk_0",
+        "fb_61451_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61489_chunk_0",
+        "fb_61476_chunk_0",
+        "fb_63870_chunk_0",
+        "fb_63895_chunk_0",
+        "fb_61465_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The videographer credited in Yulia Saparniiazova’s NYFW Facebook posts is @janesway__.\n\nSources used:\n- -fb_61489_chunk_0\n- -fb_61476_chunk_0\n- -fb_63870_chunk_0\n- -fb_63895_chunk_0\n- -fb_61465_chunk_0",
+      "sources_cited": [
+        "fb_61489_chunk_0",
+        "fb_61476_chunk_0",
+        "fb_63870_chunk_0",
+        "fb_63895_chunk_0",
+        "fb_61465_chunk_0"
+      ]
+    },
+    {
+      "question": "What fashion show did Yulia Saparniiazova attend on February 12, 2026?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61453_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61492_chunk_0",
+        "fb_61454_chunk_0",
+        "fb_63884_chunk_0",
+        "fb_63834_chunk_0",
+        "fb_63859_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Yulia Saparniiazova attended the New York Fashion Week, specifically the Christian Siriano show on February 12, 2026.\n\nSources used:\n- -fb_61454_chunk_0\n- -fb_63884_chunk_0\n- -fb_63834_chunk_0\n- -fb_63859_chunk_0",
+      "sources_cited": [
+        "fb_61454_chunk_0",
+        "fb_63884_chunk_0",
+        "fb_63834_chunk_0",
+        "fb_63859_chunk_0"
+      ]
+    },
+    {
+      "question": "What hashtag did Yulia Saparniiazova use for New York Fashion Week posts?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61450_chunk_0",
+        "fb_61451_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61492_chunk_0",
+        "fb_61485_chunk_0",
+        "fb_61534_chunk_0",
+        "fb_61544_chunk_0",
+        "fb_61499_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "#castingday\n\nSources used:\n- fb_61492_chunk_0",
+      "sources_cited": [
+        "fb_61492_chunk_0"
+      ]
+    },
+    {
+      "question": "Which Twitter account posts about Trump's statements on TruthSocial?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129372_chunk_0",
+        "tw_129375_chunk_0",
+        "tw_122442_chunk_0",
+        "tw_122418_chunk_0",
+        "tw_129377_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Donald J. Trump posts on TruthSocial. The accounts posting about Trump's statements on TruthSocial are [tw_129372_chunk_0], [tw_129375_chunk_0], [tw_122442_chunk_0], [tw_122418_chunk_0], and [tw_129377_chunk_0].\n\nSources used:\n- tw_129372_chunk_0\n- tw_129375_chunk_0\n- tw_122442_chunk_0\n- tw_122418_chunk_0\n- tw_129377_chunk_0",
+      "sources_cited": [
+        "tw_129372_chunk_0",
+        "tw_129375_chunk_0",
+        "tw_122442_chunk_0",
+        "tw_122418_chunk_0",
+        "tw_129377_chunk_0"
+      ]
+    },
+    {
+      "question": "What did a tweet say about Secretary Rubio acting as a wedding DJ?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_122863_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_124002_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_129529_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_122863_chunk_0\n- -tw_128646_chunk_0\n- -tw_124002_chunk_0\n- -tw_126637_chunk_0\n- -tw_129529_chunk_0",
+      "sources_cited": [
+        "tw_122863_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_124002_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_129529_chunk_0"
+      ]
+    },
+    {
+      "question": "What was the news about oil prices reported in a tweet from May 2026?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129987_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129987_chunk_0",
+        "tw_130808_chunk_0",
+        "tw_130685_chunk_0",
+        "tw_122468_chunk_0",
+        "ig_684_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "Oil prices plummeted over 8% after President Trump and Iran announced the Strait of Hormuz was open.\nSources used:\n- tw_122468_chunk_0",
+      "sources_cited": [
+        "tw_122468_chunk_0"
+      ]
+    },
+    {
+      "question": "What country did Iran submit a proposal to via Pakistan according to a tweet?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129988_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129672_chunk_0",
+        "tw_129506_chunk_0",
+        "tw_129398_chunk_0",
+        "tw_126147_chunk_0",
+        "tw_127453_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Pakistan.\n\nSources used:\n- tw_129398_chunk_0\n- tw_127453_chunk_0",
+      "sources_cited": [
+        "tw_129398_chunk_0",
+        "tw_127453_chunk_0"
+      ]
+    },
+    {
+      "question": "What did CNN tweet about Powerball?",
+      "category": "factual",
+      "must_cite": [
+        "tw_122066_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_1465_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_123315_chunk_0",
+        "tw_122638_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Katelin Collins de CNN, pas une pro Trump, le dit regulierement.\n\nSources used:\n- tw_126637_chunk_0",
+      "sources_cited": [
+        "tw_126637_chunk_0"
+      ]
+    },
+    {
+      "question": "What is the Instagram username of the account selling the Hello Kitty Summer Set?",
+      "category": "factual",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57611_chunk_0",
+        "ig_4_chunk_0",
+        "fb_54537_chunk_0",
+        "ig_103_chunk_0",
+        "fb_57645_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_57611_chunk_0\n- -ig_4_chunk_0\n- -fb_54537_chunk_0\n- -ig_103_chunk_0\n- -fb_57645_chunk_0",
+      "sources_cited": [
+        "fb_57611_chunk_0",
+        "ig_4_chunk_0",
+        "fb_54537_chunk_0",
+        "ig_103_chunk_0",
+        "fb_57645_chunk_0"
+      ]
+    },
+    {
+      "question": "What website does jellykawaiishop sell their Hello Kitty products on?",
+      "category": "factual",
+      "must_cite": [
+        "ig_6_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57641_chunk_0",
+        "fb_54525_chunk_0",
+        "ig_1392_chunk_0",
+        "fb_54537_chunk_0",
+        "fb_53892_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- –fb_57641_chunk_0\n- –fb_54525_chunk_0\n- –ig_1392_chunk_0\n- –fb_54537_chunk_0\n- –fb_53892_chunk_0",
+      "sources_cited": [
+        "–fb_57641_chunk_0",
+        "–fb_54525_chunk_0",
+        "–ig_1392_chunk_0",
+        "–fb_54537_chunk_0",
+        "–fb_53892_chunk_0"
+      ]
+    },
+    {
+      "question": "What discount does jellykawaiishop offer to first-time buyers?",
+      "category": "factual",
+      "must_cite": [
+        "ig_6_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_484_chunk_0",
+        "ig_1019_chunk_0",
+        "ig_1018_chunk_0",
+        "fb_53232_chunk_0",
+        "ig_1014_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "10% הנחה לעוקבות.\nSources used:\n- ig_1019_chunk_0\n- ig_1018_chunk_0\n- ig_1014_chunk_0",
+      "sources_cited": [
+        "ig_1019_chunk_0",
+        "ig_1018_chunk_0",
+        "ig_1014_chunk_0"
+      ]
+    },
+    {
+      "question": "What characters were featured in the 'sleepover' Instagram post by lawkxtty?",
+      "category": "factual",
+      "must_cite": [
+        "ig_3_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61650_chunk_0",
+        "tw_125707_chunk_0",
+        "fb_57635_chunk_0",
+        "ig_681_chunk_0",
+        "ig_1664_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -ig_681_chunk_0",
+      "sources_cited": [
+        "ig_681_chunk_0"
+      ]
+    },
+    {
+      "question": "What location was tagged in the Hello Kitty Summer Set Instagram post?",
+      "category": "factual",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_53233_chunk_0",
+        "fb_55118_chunk_0",
+        "fb_55115_chunk_0",
+        "fb_57642_chunk_0",
+        "fb_53245_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The location tagged was Burlington, Texas.\n\nSources used:\n- -fb_53233_chunk_0\n- -fb_55118_chunk_0\n- -fb_55115_chunk_0\n- -fb_57642_chunk_0\n- -fb_53245_chunk_0",
+      "sources_cited": [
+        "fb_53233_chunk_0",
+        "fb_55118_chunk_0",
+        "fb_55115_chunk_0",
+        "fb_57642_chunk_0",
+        "fb_53245_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the Hello Kitty Summer Set Instagram post by ouchhh___ receive?",
+      "category": "numerical",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57635_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57438_chunk_0",
+        "fb_57617_chunk_0",
+        "fb_57446_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_57635_chunk_0\n- -fb_57641_chunk_0\n- -fb_57438_chunk_0\n- -fb_57617_chunk_0\n- -fb_57446_chunk_0",
+      "sources_cited": [
+        "fb_57635_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57438_chunk_0",
+        "fb_57617_chunk_0",
+        "fb_57446_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the '1001 Hello Kitty Keychains' Instagram post by umeekitty get?",
+      "category": "numerical",
+      "must_cite": [
+        "ig_2_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_2_chunk_0",
+        "fb_57635_chunk_0",
+        "fb_57438_chunk_0",
+        "fb_57617_chunk_0",
+        "ig_1442_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "The '1001 Hello Kitty Keychains' Instagram post by umeekitty received 5550 likes.\n\nSources used:\n- ig_2_chunk_0",
+      "sources_cited": [
+        "ig_2_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the hello kitty sleepover post by lawkxtty get?",
+      "category": "numerical",
+      "must_cite": [
+        "ig_3_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57438_chunk_0",
+        "fb_57617_chunk_0",
+        "fb_54553_chunk_0",
+        "tw_125518_chunk_0",
+        "ig_1418_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_57438_chunk_0\n- -fb_57617_chunk_0\n- -fb_54553_chunk_0\n- -tw_125518_chunk_0\n- -ig_1418_chunk_0",
+      "sources_cited": [
+        "fb_57438_chunk_0",
+        "fb_57617_chunk_0",
+        "fb_54553_chunk_0",
+        "tw_125518_chunk_0",
+        "ig_1418_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the jellykawaiishop Hello Kitty pajamas post get?",
+      "category": "numerical",
+      "must_cite": [
+        "ig_6_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57605_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57627_chunk_0",
+        "ig_101_chunk_0",
+        "fb_57633_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The jellykawaiishop Hello Kitty pajamas post received 82 likes.\n\nSources used:\n- -fb_57605_chunk_0\n- -ig_101_chunk_0",
+      "sources_cited": [
+        "fb_57605_chunk_0",
+        "ig_101_chunk_0"
+      ]
+    },
+    {
+      "question": "How many Twitter followers does TruthTrumpPost have?",
+      "category": "numerical",
+      "must_cite": [
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_130184_chunk_0",
+        "ig_1911_chunk_0",
+        "ig_1501_chunk_0",
+        "fb_55595_chunk_0",
+        "fb_55548_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_130184_chunk_0\n- -ig_1911_chunk_0\n- -ig_1501_chunk_0\n- -fb_55595_chunk_0\n- -fb_55548_chunk_0",
+      "sources_cited": [
+        "tw_130184_chunk_0",
+        "ig_1911_chunk_0",
+        "ig_1501_chunk_0",
+        "fb_55595_chunk_0",
+        "fb_55548_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the tweet about Iran submitting a proposal via Pakistan get?",
+      "category": "numerical",
+      "must_cite": [
+        "tw_129988_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_123498_chunk_0",
+        "tw_129672_chunk_0",
+        "tw_127481_chunk_0",
+        "tw_127587_chunk_0",
+        "tw_129532_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The tweet about Iran submitting a proposal via Pakistan received 0 likes.\n\nSources used:\n- -tw_123498_chunk_0\n- -tw_129672_chunk_0\n- -tw_127481_chunk_0\n- -tw_127587_chunk_0\n- -tw_129532_chunk_0",
+      "sources_cited": [
+        "tw_123498_chunk_0",
+        "tw_129672_chunk_0",
+        "tw_127481_chunk_0",
+        "tw_127587_chunk_0",
+        "tw_129532_chunk_0"
+      ]
+    },
+    {
+      "question": "How many retweets did the Netanyahu gym video tweet get?",
+      "category": "numerical",
+      "must_cite": [
+        "tw_129990_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_124888_chunk_0",
+        "tw_124309_chunk_0",
+        "tw_124286_chunk_0",
+        "tw_124284_chunk_0",
+        "tw_124248_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_124888_chunk_0\n- -tw_124309_chunk_0\n- -tw_124286_chunk_0\n- -tw_124284_chunk_0\n- -tw_124248_chunk_0",
+      "sources_cited": [
+        "tw_124888_chunk_0",
+        "tw_124309_chunk_0",
+        "tw_124286_chunk_0",
+        "tw_124284_chunk_0",
+        "tw_124248_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did the TruthTrumpPost tweet about the oil prices fall get?",
+      "category": "numerical",
+      "must_cite": [
+        "tw_129987_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_125487_chunk_0",
+        "fb_62951_chunk_0",
+        "ig_19_chunk_0",
+        "tw_126794_chunk_0",
+        "tw_126590_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_125487_chunk_0\n- -tw_126794_chunk_0\n- -tw_126590_chunk_0",
+      "sources_cited": [
+        "tw_125487_chunk_0",
+        "tw_126794_chunk_0",
+        "tw_126590_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did Yulia Saparniiazova's Sergio Hudson fittings post on Facebook get?",
+      "category": "numerical",
+      "must_cite": [
+        "fb_61450_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61536_chunk_0",
+        "fb_61485_chunk_0",
+        "ig_6301_chunk_0",
+        "ig_5633_chunk_0",
+        "ig_6063_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The Sergio Hudson fittings post by Yulia Saparniiazova on Facebook got 7 likes.\n\nSources used:\n- -fb_61536_chunk_0",
+      "sources_cited": [
+        "fb_61536_chunk_0"
+      ]
+    },
+    {
+      "question": "How many likes did The Blonds fashion show Facebook post by Yulia Saparniiazova get?",
+      "category": "numerical",
+      "must_cite": [
+        "fb_61453_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_269_chunk_0",
+        "fb_61485_chunk_0",
+        "fb_61536_chunk_0",
+        "fb_61534_chunk_0",
+        "ig_5642_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The post by Yulia Saparniiazova on Facebook received 9 likes.\n\nSources used:\n- -fb_61485_chunk_0\n- -fb_61536_chunk_0\n- -fb_61534_chunk_0",
+      "sources_cited": [
+        "fb_61485_chunk_0",
+        "fb_61536_chunk_0",
+        "fb_61534_chunk_0"
+      ]
+    },
+    {
+      "question": "How many Twitter followers does CNN have?",
+      "category": "numerical",
+      "must_cite": [
+        "tw_122066_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_125487_chunk_0",
+        "tw_130981_chunk_0",
+        "tw_130861_chunk_0",
+        "fb_62951_chunk_0",
+        "ig_1465_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- tw_130981_chunk_0\n- tw_130861_chunk_0\n- fb_62951_chunk_0\n- ig_1465_chunk_0",
+      "sources_cited": [
+        "tw_130981_chunk_0",
+        "tw_130861_chunk_0",
+        "fb_62951_chunk_0",
+        "ig_1465_chunk_0"
+      ]
+    },
+    {
+      "question": "When was the Hello Kitty Summer Set Instagram post published?",
+      "category": "temporal",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57611_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57645_chunk_0",
+        "fb_57428_chunk_0",
+        "fb_57635_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_57611_chunk_0\n- -fb_57641_chunk_0\n- -fb_57645_chunk_0\n- -fb_57428_chunk_0\n- -fb_57635_chunk_0",
+      "sources_cited": [
+        "fb_57611_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57645_chunk_0",
+        "fb_57428_chunk_0",
+        "fb_57635_chunk_0"
+      ]
+    },
+    {
+      "question": "When was the Sergio Hudson fittings Facebook post by Yulia Saparniiazova published?",
+      "category": "temporal",
+      "must_cite": [
+        "fb_61450_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61536_chunk_0",
+        "fb_61500_chunk_0",
+        "ig_6251_chunk_0",
+        "fb_61465_chunk_0",
+        "fb_63870_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The Sergio Hudson fittings Facebook post was published on 2026-02-16T13:10:03.000Z.\n\nSources used:\n- -ig_6251_chunk_0",
+      "sources_cited": [
+        "ig_6251_chunk_0"
+      ]
+    },
+    {
+      "question": "When was the tweet about Iran's ceasefire proposal and oil prices published?",
+      "category": "temporal",
+      "must_cite": [
+        "tw_129987_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_130777_chunk_0",
+        "tw_130737_chunk_0",
+        "tw_129987_chunk_0",
+        "tw_128496_chunk_0",
+        "tw_130181_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "The tweet about Iran's ceasefire proposal and oil prices was published on 2026-05-01.\nSources used:\n- tw_129987_chunk_0\n- tw_128496_chunk_0",
+      "sources_cited": [
+        "tw_129987_chunk_0",
+        "tw_128496_chunk_0"
+      ]
+    },
+    {
+      "question": "When did Yulia Saparniiazova post about the Christian Siriano f/w 2026 show?",
+      "category": "temporal",
+      "must_cite": [
+        "fb_61451_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61487_chunk_0",
+        "fb_63831_chunk_0",
+        "fb_63806_chunk_0",
+        "fb_63856_chunk_0",
+        "fb_63881_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Yulia Saparniiazova posted about the Christian Siriano f/w 2026 show on 2026-02-14.\n\nSources used:\n- -fb_63831_chunk_0\n- -fb_63806_chunk_0\n- -fb_63856_chunk_0\n- -fb_63881_chunk_0",
+      "sources_cited": [
+        "fb_63831_chunk_0",
+        "fb_63806_chunk_0",
+        "fb_63856_chunk_0",
+        "fb_63881_chunk_0"
+      ]
+    },
+    {
+      "question": "When did CNN tweet about Powerball expanding to the UK?",
+      "category": "temporal",
+      "must_cite": [
+        "tw_122066_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_126190_chunk_0",
+        "tw_123286_chunk_0",
+        "tw_123315_chunk_0",
+        "tw_128122_chunk_0",
+        "tw_126152_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\nSources used:\n- tw_126190_chunk_0\n- tw_123286_chunk_0\n- tw_123315_chunk_0\n- tw_128122_chunk_0\n- tw_126152_chunk_0",
+      "sources_cited": [
+        "tw_126190_chunk_0",
+        "tw_123286_chunk_0",
+        "tw_123315_chunk_0",
+        "tw_128122_chunk_0",
+        "tw_126152_chunk_0"
+      ]
+    },
+    {
+      "question": "When was the Instagram post about 1001 Hello Kitty Keychains published?",
+      "category": "temporal",
+      "must_cite": [
+        "ig_2_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_2_chunk_0",
+        "fb_57641_chunk_0",
+        "fb_57634_chunk_0",
+        "fb_57635_chunk_0",
+        "fb_57645_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "The Instagram post about 1001 Hello Kitty Keychains was published on 2025-06-24.\n\nSources used:\n- ig_2_chunk_0",
+      "sources_cited": [
+        "ig_2_chunk_0"
+      ]
+    },
+    {
+      "question": "When did TruthTrumpPost tweet about Secretary Rubio as a wedding DJ?",
+      "category": "temporal",
+      "must_cite": [
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129529_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_123810_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_124002_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_129529_chunk_0\n- -tw_128646_chunk_0\n- -tw_123810_chunk_0\n- -tw_126637_chunk_0\n- -tw_124002_chunk_0",
+      "sources_cited": [
+        "tw_129529_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_123810_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_124002_chunk_0"
+      ]
+    },
+    {
+      "question": "When was The Blonds fashion show Facebook post by Yulia Saparniiazova published?",
+      "category": "temporal",
+      "must_cite": [
+        "fb_61453_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61453_chunk_0",
+        "fb_63833_chunk_0",
+        "fb_63883_chunk_0",
+        "fb_63808_chunk_0",
+        "fb_63858_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "The Facebook post was published on 2026-02-12.\n\nSources used:\n- fb_61453_chunk_0\n- fb_63833_chunk_0\n- fb_63883_chunk_0\n- fb_63808_chunk_0\n- fb_63858_chunk_0",
+      "sources_cited": [
+        "fb_61453_chunk_0",
+        "fb_63833_chunk_0",
+        "fb_63883_chunk_0",
+        "fb_63808_chunk_0",
+        "fb_63858_chunk_0"
+      ]
+    },
+    {
+      "question": "Did the Sergio Hudson fittings Facebook post by Yulia Saparniiazova have any comments?",
+      "category": "negation",
+      "must_cite": [
+        "fb_61450_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61536_chunk_0",
+        "tw_125369_chunk_0",
+        "ig_5633_chunk_0",
+        "ig_6063_chunk_0",
+        "ig_5848_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_61536_chunk_0\n- -tw_125369_chunk_0\n- -ig_5633_chunk_0\n- -ig_6063_chunk_0\n- -ig_5848_chunk_0",
+      "sources_cited": [
+        "fb_61536_chunk_0",
+        "tw_125369_chunk_0",
+        "ig_5633_chunk_0",
+        "ig_6063_chunk_0",
+        "ig_5848_chunk_0"
+      ]
+    },
+    {
+      "question": "Did Yulia Saparniiazova's Christian Siriano Fittings post with sarakerens have a location tagged?",
+      "category": "negation",
+      "must_cite": [
+        "fb_61452_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61452_chunk_0",
+        "fb_61536_chunk_0",
+        "fb_63856_chunk_0",
+        "fb_63881_chunk_0",
+        "fb_63831_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "Yulia Saparniiazova is in New York, NY, United States.\n\nSources used:\n- fb_63856_chunk_0\n- fb_63881_chunk_0\n- fb_63831_chunk_0",
+      "sources_cited": [
+        "fb_63856_chunk_0",
+        "fb_63881_chunk_0",
+        "fb_63831_chunk_0"
+      ]
+    },
+    {
+      "question": "Did the Secretary Rubio wedding DJ tweet get any retweets?",
+      "category": "negation",
+      "must_cite": [
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_128646_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_122716_chunk_0",
+        "tw_122863_chunk_0",
+        "tw_124002_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- tw_128646_chunk_0\n- tw_126637_chunk_0\n- tw_122716_chunk_0\n- tw_122863_chunk_0\n- tw_124002_chunk_0",
+      "sources_cited": [
+        "tw_128646_chunk_0",
+        "tw_126637_chunk_0",
+        "tw_122716_chunk_0",
+        "tw_122863_chunk_0",
+        "tw_124002_chunk_0"
+      ]
+    },
+    {
+      "question": "Is there any information about Trump's personal health in the retrieved social media posts?",
+      "category": "negation",
+      "must_cite": [
+        "tw_129990_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_2164_chunk_0",
+        "tw_122418_chunk_0",
+        "tw_129374_chunk_0",
+        "tw_129372_chunk_0",
+        "tw_129375_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Trump's health statement #trump #maga #death #heart #america.\n\nSources used:\n- -ig_2164_chunk_0\n",
+      "sources_cited": [
+        "ig_2164_chunk_0"
+      ]
+    },
+    {
+      "question": "Did the Iran submitted proposal tweet get retweeted?",
+      "category": "negation",
+      "must_cite": [
+        "tw_129988_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129672_chunk_0",
+        "tw_129532_chunk_0",
+        "tw_127453_chunk_0",
+        "tw_127481_chunk_0",
+        "tw_127587_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- tw_129672_chunk_0\n- tw_129532_chunk_0\n- tw_127453_chunk_0\n- tw_127481_chunk_0\n- tw_127587_chunk_0",
+      "sources_cited": [
+        "tw_129672_chunk_0",
+        "tw_129532_chunk_0",
+        "tw_127453_chunk_0",
+        "tw_127481_chunk_0",
+        "tw_127587_chunk_0"
+      ]
+    },
+    {
+      "question": "Does the Hello Kitty crochet set seller (ouchhh___) sell on multiple platforms or only through Instagram?",
+      "category": "negation",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_1392_chunk_0",
+        "fb_53830_chunk_0",
+        "fb_54537_chunk_0",
+        "ig_1395_chunk_0",
+        "fb_53880_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- ig_1392_chunk_0\n- fb_53830_chunk_0\n- fb_54537_chunk_0\n- fb_53880_chunk_0",
+      "sources_cited": [
+        "ig_1392_chunk_0",
+        "fb_53830_chunk_0",
+        "fb_54537_chunk_0",
+        "fb_53880_chunk_0"
+      ]
+    },
+    {
+      "question": "Was there any Facebook post about NYFW that had more than 10 likes?",
+      "category": "negation",
+      "must_cite": [
+        "fb_61453_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_59823_chunk_0",
+        "fb_59660_chunk_0",
+        "ig_6281_chunk_0",
+        "ig_5613_chunk_0",
+        "ig_5828_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Yes, there was an Instagram post by Yulia Saparniiazova with 1028 likes.\n\nSources used:\n- ig_5828_chunk_0\n- ig_5613_chunk_0\n- ig_6281_chunk_0",
+      "sources_cited": [
+        "ig_5828_chunk_0",
+        "ig_5613_chunk_0",
+        "ig_6281_chunk_0"
+      ]
+    },
+    {
+      "question": "Which Hello Kitty Instagram post got more likes: the Summer Set by ouchhh___ or the sleepover post by lawkxtty?",
+      "category": "comparison",
+      "must_cite": [
+        "ig_1_chunk_0",
+        "ig_3_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_1447_chunk_0",
+        "fb_57428_chunk_0",
+        "fb_57645_chunk_0",
+        "ig_1442_chunk_0",
+        "fb_57635_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The Summer Set by ouchhh___ post got more likes (44410) than the sleepover post by lawkxtty (8043).\n\nSources used:\n- ig_1442_chunk_0\n- ig_1447_chunk_0",
+      "sources_cited": [
+        "ig_1442_chunk_0",
+        "ig_1447_chunk_0"
+      ]
+    },
+    {
+      "question": "Which got more engagement: the tweet about Iran submitting a proposal or the tweet about oil prices falling?",
+      "category": "comparison",
+      "must_cite": [
+        "tw_129987_chunk_0",
+        "tw_129988_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_130763_chunk_0",
+        "tw_130703_chunk_0",
+        "tw_130889_chunk_0",
+        "tw_130929_chunk_0",
+        "tw_128024_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\nSources used:\n- tw_130763_chunk_0\n- tw_130703_chunk_0\n- tw_130889_chunk_0\n- tw_130929_chunk_0\n- tw_128024_chunk_0",
+      "sources_cited": [
+        "tw_130763_chunk_0",
+        "tw_130703_chunk_0",
+        "tw_130889_chunk_0",
+        "tw_130929_chunk_0",
+        "tw_128024_chunk_0"
+      ]
+    },
+    {
+      "question": "Which NYFW Facebook post by Yulia Saparniiazova had more likes: Sergio Hudson fittings or Christian Siriano f/w 2026?",
+      "category": "comparison",
+      "must_cite": [
+        "fb_61450_chunk_0",
+        "fb_61451_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_6250_chunk_0",
+        "ig_6251_chunk_0",
+        "ig_6301_chunk_0",
+        "ig_5848_chunk_0",
+        "ig_6063_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The Sergio Hudson fittings post (ig_6251_chunk_0) had more likes (640) than the Christian Siriano f/w 2026 post (ig_6250_chunk_0), which had 1651 likes.\n\nSources used:\n- ig_6251_chunk_0\n- ig_6250_chunk_0",
+      "sources_cited": [
+        "ig_6251_chunk_0",
+        "ig_6250_chunk_0"
+      ]
+    },
+    {
+      "question": "Who has more Twitter followers: CNN or TruthTrumpPost?",
+      "category": "comparison",
+      "must_cite": [
+        "tw_122066_chunk_0",
+        "tw_129985_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129372_chunk_0",
+        "tw_129373_chunk_0",
+        "tw_122418_chunk_0",
+        "tw_129374_chunk_0",
+        "tw_122440_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_129372_chunk_0\n- -tw_129373_chunk_0\n- -tw_122418_chunk_0\n- -tw_129374_chunk_0\n- -tw_122440_chunk_0",
+      "sources_cited": [
+        "tw_129372_chunk_0",
+        "tw_129373_chunk_0",
+        "tw_122418_chunk_0",
+        "tw_129374_chunk_0",
+        "tw_122440_chunk_0"
+      ]
+    },
+    {
+      "question": "Which Hello Kitty Instagram post got more likes: the jellykawaiishop pajamas post or the ouchhh___ Summer Set post?",
+      "category": "comparison",
+      "must_cite": [
+        "ig_1_chunk_0",
+        "ig_6_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_57428_chunk_0",
+        "fb_57645_chunk_0",
+        "ig_1447_chunk_0",
+        "fb_57641_chunk_0",
+        "ig_11_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The jellykawaiishop pajamas post got more likes (8043) than the ouchhh___ Summer Set post (3).\n\nSources used:\n- ig_1447_chunk_0",
+      "sources_cited": [
+        "ig_1447_chunk_0"
+      ]
+    },
+    {
+      "question": "Which Iran-related tweet had more retweets: the ceasefire proposal tweet or the proposal submitted via Pakistan tweet?",
+      "category": "comparison",
+      "must_cite": [
+        "tw_129987_chunk_0",
+        "tw_129988_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_122950_chunk_0",
+        "tw_125072_chunk_0",
+        "tw_127587_chunk_0",
+        "tw_130752_chunk_0",
+        "tw_130792_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\nSources used:\n- -tw_122950_chunk_0\n- -tw_125072_chunk_0\n- -tw_127587_chunk_0\n- -tw_130752_chunk_0\n- -tw_130792_chunk_0",
+      "sources_cited": [
+        "tw_122950_chunk_0",
+        "tw_125072_chunk_0",
+        "tw_127587_chunk_0",
+        "tw_130752_chunk_0",
+        "tw_130792_chunk_0"
+      ]
+    },
+    {
+      "question": "Which NYFW Facebook post by Yulia Saparniiazova had the most likes overall?",
+      "category": "comparison",
+      "must_cite": [
+        "fb_61453_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61536_chunk_0",
+        "fb_61485_chunk_0",
+        "fb_59660_chunk_0",
+        "fb_61500_chunk_0",
+        "ig_5633_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The Instagram post by Yulia Saparniiazova had the most likes overall (1796).\n\nSources used:\n- ig_5633_chunk_0",
+      "sources_cited": [
+        "ig_5633_chunk_0"
+      ]
+    },
+    {
+      "question": "Which tweet got more likes: the one about Trump criticizing the German Chancellor or the one about British PM on Jews?",
+      "category": "comparison",
+      "must_cite": [
+        "tw_129991_chunk_0",
+        "tw_129992_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_128646_chunk_0",
+        "tw_129556_chunk_0",
+        "tw_123620_chunk_0",
+        "tw_125376_chunk_0",
+        "tw_124140_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- tw_128646_chunk_0\n- tw_129556_chunk_0\n- tw_123620_chunk_0\n- tw_125376_chunk_0\n- tw_124140_chunk_0",
+      "sources_cited": [
+        "tw_128646_chunk_0",
+        "tw_129556_chunk_0",
+        "tw_123620_chunk_0",
+        "tw_125376_chunk_0",
+        "tw_124140_chunk_0"
+      ]
+    },
+    {
+      "question": "What scam warning did the Hello Kitty Summer Set seller post on Instagram?",
+      "category": "factual",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_54537_chunk_0",
+        "fb_57611_chunk_0",
+        "fb_53250_chunk_0",
+        "fb_57641_chunk_0",
+        "ig_101_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -fb_54537_chunk_0\n- -fb_57611_chunk_0\n- -fb_53250_chunk_0\n- -fb_57641_chunk_0\n- -ig_101_chunk_0",
+      "sources_cited": [
+        "fb_54537_chunk_0",
+        "fb_57611_chunk_0",
+        "fb_53250_chunk_0",
+        "fb_57641_chunk_0",
+        "ig_101_chunk_0"
+      ]
+    },
+    {
+      "question": "What shipping timeline did the Hello Kitty Summer Set seller give for preorders placed in late May or early June?",
+      "category": "factual",
+      "must_cite": [
+        "ig_1_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_1_chunk_0",
+        "fb_57611_chunk_0",
+        "ig_1399_chunk_0",
+        "fb_54556_chunk_0",
+        "fb_55105_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "If you ordered in Late May/ Early June: this should be shipped within next week. If you ordered in Mid-Late June, it will be shipped in Early - Mid July.\n\nSources used:\n- ig_1_chunk_0",
+      "sources_cited": [
+        "ig_1_chunk_0"
+      ]
+    },
+    {
+      "question": "Who were the people Yulia Saparniiazova was tagged with in the Christian Siriano Fittings Facebook post?",
+      "category": "factual",
+      "must_cite": [
+        "fb_61452_chunk_0"
+      ],
+      "retrieved_ids": [
+        "fb_61452_chunk_0",
+        "fb_61536_chunk_0",
+        "fb_61473_chunk_0",
+        "fb_61496_chunk_0",
+        "ig_5633_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "Yulia Saparniiazova was tagged with sarakerens and andrewboocs in the Christian Siriano Fittings Facebook post.\n\nSources used:\n- -fb_61452_chunk_0\n- -fb_61536_chunk_0\n",
+      "sources_cited": [
+        "fb_61452_chunk_0",
+        "fb_61536_chunk_0"
+      ]
+    },
+    {
+      "question": "What Trump quote about the Israeli president was shared in a tweet?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129990_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_122630_chunk_0",
+        "tw_124264_chunk_0",
+        "tw_130951_chunk_0",
+        "tw_130838_chunk_0",
+        "tw_123662_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "Trump said Israeli President Benjamin Netanyahu was “brave, loyal, and smart.”\n\nSources used:\n- tw_122630_chunk_0\n- tw_124264_chunk_0",
+      "sources_cited": [
+        "tw_122630_chunk_0",
+        "tw_124264_chunk_0"
+      ]
+    },
+    {
+      "question": "What did Trump say about the German Chancellor in a tweet?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129991_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_129991_chunk_0",
+        "tw_129493_chunk_0",
+        "tw_126899_chunk_0",
+        "tw_130004_chunk_0",
+        "tw_130394_chunk_0"
+      ],
+      "hit": true,
+      "precision": 1.0,
+      "answer": "President Trump on German Chancellor: 🇩🇪🇺🇸 He's doing a terrible job. He's got immigration problems, he's got energy problems, he's got problems of all kinds, and he's got a big problem with Ukraine, because they're in that mess. And he criticized me for doing the whole thing https://t.co/2XQoTIJjgM\n\nSources used:\n- tw_129991_chunk_0\n- tw_130004_chunk_0",
+      "sources_cited": [
+        "tw_129991_chunk_0",
+        "tw_130004_chunk_0"
+      ]
+    },
+    {
+      "question": "What location was mentioned in the tweet about people waiting for President Trump?",
+      "category": "factual",
+      "must_cite": [
+        "tw_129989_chunk_0"
+      ],
+      "retrieved_ids": [
+        "tw_125052_chunk_0",
+        "tw_122793_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_128449_chunk_0",
+        "tw_122638_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -tw_125052_chunk_0\n- -tw_122793_chunk_0\n- -tw_128646_chunk_0\n- -tw_128449_chunk_0\n- -tw_122638_chunk_0",
+      "sources_cited": [
+        "tw_125052_chunk_0",
+        "tw_122793_chunk_0",
+        "tw_128646_chunk_0",
+        "tw_128449_chunk_0",
+        "tw_122638_chunk_0"
+      ]
+    },
+    {
+      "question": "What did the joykawaiishop6 Instagram post offer customers?",
+      "category": "factual",
+      "must_cite": [
+        "ig_10_chunk_0"
+      ],
+      "retrieved_ids": [
+        "ig_269_chunk_0",
+        "ig_625_chunk_0",
+        "ig_1938_chunk_0",
+        "fb_60809_chunk_0",
+        "tw_127396_chunk_0"
+      ],
+      "hit": false,
+      "precision": 0.0,
+      "answer": "The information was not found in the retrieved posts.\n\nSources used:\n- -ig_269_chunk_0\n- -ig_625_chunk_0\n- -ig_1938_chunk_0\n- -fb_60809_chunk_0\n- -tw_127396_chunk_0",
+      "sources_cited": [
+        "ig_269_chunk_0",
+        "ig_625_chunk_0",
+        "ig_1938_chunk_0",
+        "fb_60809_chunk_0",
+        "tw_127396_chunk_0"
+      ]
+    }
+  ]
+}
